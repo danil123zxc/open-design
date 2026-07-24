@@ -1,0 +1,26 @@
+{
+  "candidateId": "354830c4-3ac7-4029-859f-af83dffa629f",
+  "projectId": "brand-checkpoint-chess-platform-e1ef7b",
+  "runId": "fb672b30-b7d3-4eb9-9164-d597bb3a0a41",
+  "conversationId": "f9c9bfec-3fb5-495d-bf43-aec6524cc427",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md after a successful run.",
+    "detectedAt": 1784801519091
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 4991,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 1952,
+      "copied": true
+    }
+  ]
+}

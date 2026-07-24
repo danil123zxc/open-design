@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "checkpoint-chess-platform-design-system-mrygd7m4",
+  "title": "Checkpoint Chess Platform Design System",
+  "version": "0.1.0",
+  "description": "Version 2.0.0 of the existing registered Open Design system `user:checkpoint-chess-platform-vercel-app`.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
